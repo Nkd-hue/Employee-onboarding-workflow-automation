@@ -170,12 +170,14 @@ Content-Type: application/json
 | Monitoring | Set up alerts in Microsoft Sentinel for workflow failures to catch provisioning gaps in real time |
 
 ## Screenshots
-<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 7 22 39 AM" src="https://github.com/user-attachments/assets/aea57b3e-57de-4983-aad9-e849e22644de" />
-<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 7 36 56 AM" src="https://github.com/user-attachments/assets/03af0c17-1567-45af-b92c-00db5061e306" />
-<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 39 55 AM" src="https://github.com/user-attachments/assets/d9b0463f-bbe3-46f2-b9c8-1a2905e481d1" />
-<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 39 55 AM" src="https://github.com/user-attachments/assets/5f40a891-ad21-4f11-a112-ef99a35a197c" />
-<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 41 01 AM" src="https://github.com/user-attachments/assets/4f062c51-3e48-4e64-ac57-d8ef1e567d56" />
-<img width="1290" height="2796" alt="image" src="https://github.com/user-attachments/assets/813caadb-b3ed-4f17-8f4c-3de38d67ed01" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 7 22 39 AM" src="https://github.com/user-attachments/assets/bca80b04-05ef-4a55-a335-8b78cf88e903" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 7 36 56 AM" src="https://github.com/user-attachments/assets/3089a74d-a4a6-4f00-b2ce-bc0d9eeb958a" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 7 54 59 AM" src="https://github.com/user-attachments/assets/229af2d9-6a34-4490-8b59-3cf1d6d4e78b" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 39 25 AM" src="https://github.com/user-attachments/assets/6b60d785-339f-4b29-92a7-3e4c952107d7" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 39 55 AM" src="https://github.com/user-attachments/assets/41342563-dfe8-466b-a345-2c8adeb6dfa4" />
+<img width="1710" height="1107" alt="Screenshot 2026-04-27 at 8 41 01 AM" src="https://github.com/user-attachments/assets/58b20f51-5991-4ac1-8451-5ed0c5a4af6e" />
+<img width="645" height="1398" alt="IMG_7905" src="https://github.com/user-attachments/assets/9d6b1524-c52f-451d-81b5-059ab2b8f114" />
+
 
 ---
 
